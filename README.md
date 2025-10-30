@@ -2,7 +2,7 @@
 📂 **Repository:** [https://github.com/ebelingbn-debug/BeeMind_AI_Project](https://github.com/ebelingbn-debug/BeeMind_AI_Project)  
 
 **Author:** B. Ebeling  
-**Institution:** [Your School Name]  
+**Institution:** Southern New Hampshire University  
 **Date:** October 2025  
 
 BeeMind is an AI-based hive monitoring prototype that uses acoustic analysis to detect honeybee colony health conditions.  
