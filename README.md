@@ -1,7 +1,6 @@
 # 🐝 BeeMind: AI-Powered Honeybee Health Monitoring System  
 
-📂 **Repository:** [https://github.com/ebelingbn-debug/BeeMind_AI_Project](https://github.com/ebelingbn-debug/BeeMind_AI_Project)  
-
+📂 **Repository:** https://github.com/bridget-ebeling/beemind
 **Author:** B. Ebeling  
 **Institution:** Southern New Hampshire University  
 **Date:** October 2025  
